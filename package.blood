@@ -1,0 +1,7 @@
+Package {
+    name: "blood_verify_contract"
+    version: "0.2.1"
+    entry: "blood_verify_contract.main"
+    toolchain: "0.0.28"
+    caps: []
+}
