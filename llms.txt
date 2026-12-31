@@ -1,12 +1,13 @@
 # blood-verify-ci
 
-> Repository trust-file and local link evidence gate. Independent community local candidate, not released.
+> Repository evidence and recorded behavioral parity gate. Independent experimental community project.
 
 ## Reference
 - [README](README.md)
 - [Implementation](verify.py)
+- [Manifest](package.blood)
 - [Agent skill](skills/blood-verify-ci/SKILL.md)
 - [Security](SECURITY.md)
 
 ## Scope
-Local checks, not a security certification or search score.
+Recorded tool-permission audit only, not static effect analysis or a cryptographic signature.

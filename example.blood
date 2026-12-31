@@ -1,0 +1,14 @@
+namespace blood_verify_contract
+
+/// Exact permission match reference; not a static capability audit.
+pub fn permission_allowed(requested: str, allowed: str) -> bool {
+    !requested.is_empty() && requested == allowed
+}
+
+pub fn main() -> u8 {
+    if permission_allowed("Fs", "Fs") && !permission_allowed("Net", "Fs") { 0 } else { 1 }
+}
+
+test "example contract" {
+    assert permission_allowed("Fs", "Fs") && !permission_allowed("Net", "Fs")
+}
