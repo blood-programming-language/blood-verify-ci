@@ -1,0 +1,12 @@
+# blood-verify-ci
+
+> Repository trust-file and local link evidence gate. Independent community local candidate, not released.
+
+## Reference
+- [README](README.md)
+- [Implementation](verify.py)
+- [Agent skill](skills/blood-verify-ci/SKILL.md)
+- [Security](SECURITY.md)
+
+## Scope
+Local checks, not a security certification or search score.
